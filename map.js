@@ -67,7 +67,7 @@ function renderLegend() {
 function renderSummary() {
   if (!summary) return;
   const counties = picker.value ? [countyLayers.get(picker.value).feature.properties.NAME] : Object.keys(summary.by_county);
-  const table = document.querySelector('tbody');
+  const table = document.querySelector('#summary tbody');
   const results = scenario.value === 'base' ? summary.by_county : summary.alternate_by_county;
   byId('table-title').textContent = counties.length === 1 ? counties[0] : 'All three counties';
   table.replaceChildren(...[3,2,1,4,0,5].map(i => {
@@ -82,6 +82,37 @@ function renderSummary() {
     return tr;
   }));
   byId('scenario-note').textContent = number.format(summary.alt_changed_km2) + ' km² of mapped pine changes class under the alternate thresholds across the study area. Overlap describes mapped 2024 damage only.';
+}
+
+let priorityMarker;
+function renderPriorities() {
+  byId('priority-note').textContent = number.format(summary.priority_km2) + ' km² of pine stayed in the higher class under both distance rules. ' +
+    'The table ranks connected patches within county boundaries by area. The 2024 observations were kept out of this ranking.';
+  byId('priority-table').replaceChildren(...summary.priority_patches.slice(0, 5).map(patch => {
+    const tr = document.createElement('tr');
+    const position = [patch.lat, patch.lng];
+    const label = patch.lat.toFixed(4) + '°, ' + patch.lng.toFixed(4) + '°';
+    const button = row('button', label);
+    button.type = 'button';
+    button.className = 'patch-link';
+    button.setAttribute('aria-label', 'Show priority patch at ' + label);
+    button.addEventListener('click', () => {
+      layerControl('priority').checked = true;
+      displayLayer('priority');
+      priorityMarker?.remove();
+      priorityMarker = L.circleMarker(position, {color:'#fff', weight:3, fillColor:'#16392d',
+        fillOpacity:1, radius:7, pane:'damage'}).addTo(map);
+      priorityMarker.bindTooltip(patch.county + ' · ' + number.format(patch.area_km2) + ' km²');
+      byId('map').scrollIntoView({block:'start'});
+      map.setView(position, 12);
+      priorityMarker.openTooltip();
+      byId('detail').textContent = patch.county + ' · high under both scenarios · ' + number.format(patch.area_km2) + ' km² patch';
+    });
+    const cell = document.createElement('td');
+    cell.append(button);
+    tr.append(cell, row('td', patch.county), row('td', number.format(patch.area_km2)));
+    return tr;
+  }));
 }
 
 function raster(name, pane, opacity) {
@@ -166,10 +197,11 @@ async function initialize() {
     local('damage-2021-2023.geojson'), local('damage-2024.geojson')
   ]);
   summary = stats;
-  for (const [name,pane,opacity] of [['susceptibility','coverage',.83], ['alternate','coverage',.83], ['pine-vegetation','pine',.72]]) {
+  for (const [name,pane,opacity] of [['susceptibility','coverage',.83], ['alternate','coverage',.83], ['pine-vegetation','pine',.72], ['priority','pine',.94]]) {
     images[name] = raster(name,pane,opacity);
   }
   layers.pine = images['pine-vegetation'].layer;
+  layers.priority = images.priority.layer;
   layers.counties = L.geoJSON(counties, {
     pane:'boundaries', interactive:false, style:{color:'#163d36', weight:2.3, fill:false},
     attribution:'Study boundaries: U.S. Census Bureau TIGERweb',
@@ -187,10 +219,11 @@ async function initialize() {
       }
     });
   }
-  ['counties','rating','pine','history','validation'].forEach(displayLayer);
+  ['counties','rating','pine','priority','history','validation'].forEach(displayLayer);
   bounds = layers.counties.getBounds();
   map.fitBounds(bounds, {padding:[26,26]});
   renderSummary();
+  renderPriorities();
   byId('status').textContent = 'Map and county results loaded.';
 }
 initialize().catch(error => {

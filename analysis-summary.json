@@ -176,6 +176,273 @@
   ],
   "alt_changed_km2": 110.72,
   "mapped_pine_km2": 1096.64,
+  "priority_km2": 94.41,
+  "priority_2024_overlap_km2": 1.63,
+  "priority_by_county": {
+    "Clear Creek County": 34.5,
+    "Gilpin County": 23.39,
+    "Jefferson County": 36.51
+  },
+  "priority_patches": [
+    {
+      "county": "Gilpin County",
+      "area_km2": 4.59,
+      "lat": 39.78329,
+      "lng": -105.438379
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 3.42,
+      "lat": 39.639964,
+      "lng": -105.443292
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 3.12,
+      "lat": 39.796699,
+      "lng": -105.460541
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 3.08,
+      "lat": 39.751639,
+      "lng": -105.47939
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 2.46,
+      "lat": 39.724417,
+      "lng": -105.366436
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 2.36,
+      "lat": 39.632669,
+      "lng": -105.49893
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 2.23,
+      "lat": 39.706213,
+      "lng": -105.427907
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 2.01,
+      "lat": 39.426678,
+      "lng": -105.172621
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 1.69,
+      "lat": 39.750165,
+      "lng": -105.523087
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.69,
+      "lat": 39.857383,
+      "lng": -105.384235
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 1.64,
+      "lat": 39.746003,
+      "lng": -105.587156
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.6,
+      "lat": 39.748903,
+      "lng": -105.34492
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 1.59,
+      "lat": 39.775752,
+      "lng": -105.548682
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.39,
+      "lat": 39.832426,
+      "lng": -105.351172
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.27,
+      "lat": 39.627977,
+      "lng": -105.38047
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.21,
+      "lat": 39.459078,
+      "lng": -105.342242
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.18,
+      "lat": 39.468831,
+      "lng": -105.301246
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 1.16,
+      "lat": 39.900246,
+      "lng": -105.584298
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.14,
+      "lat": 39.468068,
+      "lng": -105.344773
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 1.06,
+      "lat": 39.71999,
+      "lng": -105.516618
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 1.06,
+      "lat": 39.746274,
+      "lng": -105.364054
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.97,
+      "lat": 39.769719,
+      "lng": -105.457863
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 0.93,
+      "lat": 39.667103,
+      "lng": -105.40272
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 0.91,
+      "lat": 39.71399,
+      "lng": -105.56317
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.89,
+      "lat": 39.54542,
+      "lng": -105.254263
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.83,
+      "lat": 39.810069,
+      "lng": -105.491044
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.8,
+      "lat": 39.827774,
+      "lng": -105.55493
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.78,
+      "lat": 39.784897,
+      "lng": -105.51627
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.77,
+      "lat": 39.554849,
+      "lng": -105.336901
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 0.73,
+      "lat": 39.726336,
+      "lng": -105.534558
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.71,
+      "lat": 39.656207,
+      "lng": -105.394343
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 0.7,
+      "lat": 39.758398,
+      "lng": -105.549377
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.69,
+      "lat": 39.465731,
+      "lng": -105.253972
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.69,
+      "lat": 39.662192,
+      "lng": -105.329522
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.63,
+      "lat": 39.808049,
+      "lng": -105.336883
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.62,
+      "lat": 39.444244,
+      "lng": -105.359576
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 0.57,
+      "lat": 39.632118,
+      "lng": -105.477317
+    },
+    {
+      "county": "Clear Creek County",
+      "area_km2": 0.57,
+      "lat": 39.665524,
+      "lng": -105.480041
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.57,
+      "lat": 39.772607,
+      "lng": -105.534083
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.56,
+      "lat": 39.829819,
+      "lng": -105.529942
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.56,
+      "lat": 39.832965,
+      "lng": -105.544552
+    },
+    {
+      "county": "Gilpin County",
+      "area_km2": 0.53,
+      "lat": 39.763898,
+      "lng": -105.467401
+    },
+    {
+      "county": "Jefferson County",
+      "area_km2": 0.53,
+      "lat": 39.804213,
+      "lng": -105.329783
+    }
+  ],
   "bounds": [
     [
       39.092111206563175,

@@ -10,7 +10,7 @@
 <script defer src="map.js"></script>
 </head>
 <body>
-<header><div><p>Colorado Front Range</p><h1>Mountain Pine Beetle Susceptibility</h1></div><nav><a href="#summary">County results</a><a href="#methods">Data and methods</a></nav></header>
+<header><div><p>Colorado Front Range</p><h1>Mountain Pine Beetle Susceptibility</h1></div><nav><a href="#priorities">Field priorities</a><a href="#summary">County results</a><a href="#methods">Data and methods</a></nav></header>
 <main>
 <section class="explorer" aria-label="Interactive map">
 <aside>
@@ -21,6 +21,7 @@
 <section aria-labelledby="legend"><h2 id="legend">Map legend</h2><div id="classes"></div></section>
 <fieldset><legend>Map layers</legend>
 <label><input type="checkbox" data-layer="rating" checked> Susceptibility classes</label>
+<label><input type="checkbox" data-layer="priority"> High under both scenarios <span class="dot priority"></span></label>
 <label><input type="checkbox" data-layer="pine"> LANDFIRE pine vegetation</label>
 <label><input type="checkbox" data-layer="history"> USFS damage, 2021–2023</label>
 <label><input type="checkbox" data-layer="validation"> USFS damage, 2024 <span class="dot validation"></span></label>
@@ -34,6 +35,14 @@
 <div id="map" aria-label="Map of Jefferson, Clear Creek and Gilpin counties"></div>
 <div class="identify" aria-live="polite"><strong>Identify</strong><span id="detail">Click the map to see the rating at a location.</span></div>
 </div>
+</section>
+<section id="priorities" class="sheet">
+<h2>Where to start checking</h2>
+<p id="priority-note"></p>
+<div class="table-wrap"><table><caption>Largest connected high-priority patches</caption>
+<thead><tr><th scope="col">Map location</th><th scope="col">County</th><th scope="col">Patch area (km²)</th></tr></thead>
+<tbody id="priority-table"></tbody></table></div>
+<p>Each point is inside its mapped patch. Check land ownership, access, and field conditions before visiting.</p>
 </section>
 <section id="summary" class="sheet"><h2>County results</h2><p id="scenario-note"></p>
 <div class="table-wrap"><table><caption id="table-title"></caption><thead><tr><th scope="col">Map class</th><th scope="col">Area (km²)</th><th scope="col">2024 damage overlap (km²)</th></tr></thead><tbody></tbody></table></div></section>
