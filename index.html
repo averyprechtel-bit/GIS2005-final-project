@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mountain Pine Beetle Susceptibility | Colorado Front Range</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="map.js"></script>
+</head>
+<body>
+<header><div><p>Colorado Front Range</p><h1>Mountain Pine Beetle Susceptibility</h1></div><nav><a href="#summary">County results</a><a href="#methods">Data and methods</a></nav></header>
+<main>
+<section class="explorer" aria-label="Interactive map">
+<aside>
+<label for="county">Study area</label>
+<select id="county"><option value="">All three counties</option></select>
+<label for="scenario">Distance thresholds</label>
+<select id="scenario"><option value="base">1 km and 3 km</option><option value="alternate">0.75 km and 2.5 km</option></select>
+<section aria-labelledby="legend"><h2 id="legend">Map legend</h2><div id="classes"></div></section>
+<fieldset><legend>Map layers</legend>
+<label><input type="checkbox" data-layer="rating" checked> Susceptibility classes</label>
+<label><input type="checkbox" data-layer="pine"> LANDFIRE pine vegetation</label>
+<label><input type="checkbox" data-layer="history"> USFS damage, 2021–2023</label>
+<label><input type="checkbox" data-layer="validation"> USFS damage, 2024 <span class="dot validation"></span></label>
+<label><input type="checkbox" data-layer="counties" checked> Study county outlines</label>
+<label><input type="checkbox" data-layer="tiger"> Live Census county boundaries</label>
+<label><input type="checkbox" data-layer="imagery" checked> USGS aerial imagery</label>
+</fieldset>
+<p id="status" role="status">Loading map layers…</p>
+</aside>
+<div class="map-panel">
+<div id="map" aria-label="Map of Jefferson, Clear Creek and Gilpin counties"></div>
+<div class="identify" aria-live="polite"><strong>Identify</strong><span id="detail">Click the map to see the rating at a location.</span></div>
+</div>
+</section>
+<section id="summary" class="sheet"><h2>County results</h2><p id="scenario-note"></p>
+<div class="table-wrap"><table><caption id="table-title"></caption><thead><tr><th scope="col">Map class</th><th scope="col">Area (km²)</th><th scope="col">2024 damage overlap (km²)</th></tr></thead><tbody></tbody></table></div></section>
+<section id="methods" class="sheet"><h2>Data and methods</h2>
+<p>This screening map combines mapped pine vegetation with distance from 2021–2023 mountain pine beetle damage. Greater proximity gives a higher screening class. The 2024 polygons are used for a separate comparison.</p>
+<p>Distances use projected buffers around the survey polygons, followed by an overlay with five LANDFIRE pine vegetation classes and the three counties. The alternate thresholds show how the class boundaries change. The surveys map observed damage and coverage can vary. The map supports prioritizing a closer look and does not estimate outbreak probability.</p>
+<ul><li><a href="https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InsectandDiseaseSurvey_01/MapServer/1">USDA Forest Service and partners · Insect and Disease Survey</a></li>
+<li><a href="https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2023/LF2023_EVT_CONUS/ImageServer">LANDFIRE · 2023 Existing Vegetation Type</a></li>
+<li><a href="https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Current/MapServer/82">U.S. Census Bureau · TIGERweb counties</a></li>
+<li><a href="https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer">USGS National Map · Imagery Only</a></li></ul>
+</section>
+</main>
+</body>
+</html>

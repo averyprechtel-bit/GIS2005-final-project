@@ -1,0 +1,29 @@
+:root{font:15px/1.45 system-ui,sans-serif;color:#18342b;background:#edf2ed}
+*{box-sizing:border-box}
+body{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem clamp(1rem,4vw,3rem);background:#16392d;color:#fff;border-bottom:4px solid #83ab88}
+header p{margin:0;color:#c6dfc8;font-size:.9rem}
+h1{margin:.15rem 0 0;font-size:clamp(1.55rem,3.35vw,2.55rem);font-weight:650;letter-spacing:-.035em}
+nav{display:flex;gap:1rem;flex-wrap:wrap}nav a{color:#e3f3e5;white-space:nowrap}
+.explorer{display:grid;grid-template-columns:minmax(15rem,19rem) minmax(0,1fr)}
+aside{padding:1.15rem;background:#fbfcf9;border-right:1px solid #cad8cb}
+select{display:block;width:100%;margin:.35rem 0 .85rem;padding:.42rem;background:white;border:1px solid #9cac9e;border-radius:4px;font:inherit;color:inherit}
+fieldset{margin:1rem 0 0;padding:.38rem .65rem .5rem;border:1px solid #cbd7cd;border-radius:5px}
+fieldset label{display:block;margin:.22rem 0}
+input{accent-color:#286846}
+h2{font-size:1.1rem;margin:0 0 .5rem}
+#classes p{display:flex;align-items:center;gap:.55rem;margin:.32rem 0}
+.swatch,.dot{display:inline-block;flex:none;width:1rem;height:1rem;border:1px solid #193a3366;border-radius:3px;vertical-align:middle}
+.validation{background:#b04be5}
+#status{margin:.7rem 0 0;font-size:.82rem;color:#4d6558}
+.map-panel{display:flex;flex-direction:column;min-width:0;background:#f7faf6}
+#map{flex:1;min-height:30rem;background:#dfe8e0}
+.identify{display:flex;gap:.85rem;align-items:baseline;padding:.75rem 1rem;border-bottom:1px solid #cbd7cd}
+.identify span{color:#394d42}
+.sheet{max-width:62rem;margin:1.45rem auto;padding:1.15rem 1.3rem;background:#fff;border:1px solid #cad8cb;border-radius:7px}
+.sheet p{margin:.6rem 0}
+.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%}
+caption{text-align:left;font-weight:600;padding:.5rem 0}th,td{text-align:left;padding:.52rem .65rem;border-bottom:1px solid #dbe4dc}
+thead{background:#e6eee6}a{color:#12563f}
+.leaflet-image-layer{image-rendering:pixelated}
+@media(max-width:720px){header{align-items:flex-start;flex-direction:column}.explorer{grid-template-columns:1fr}.map-panel{grid-row:1}#map{min-height:54svh}.sheet{margin:1rem .75rem}.identify{min-height:3.5rem}}
