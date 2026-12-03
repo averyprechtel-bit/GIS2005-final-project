@@ -193,7 +193,7 @@ async function initialize() {
   renderLegend();
   displayLayer('imagery');
   const [stats,counties,history,later] = await Promise.all([
-    local('analysis-summary.json'), local('counties.geojson'),
+    local('analysis-summary.json?v=field-priorities'), local('counties.geojson'),
     local('damage-2021-2023.geojson'), local('damage-2024.geojson')
   ]);
   summary = stats;
