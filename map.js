@@ -81,13 +81,12 @@ function renderSummary() {
     tr.append(heading, ...totals.map(n => row('td', number.format(n))));
     return tr;
   }));
-  byId('scenario-note').textContent = number.format(summary.alt_changed_km2) + ' km² of mapped pine changes class under the alternate thresholds across the study area. Overlap describes mapped 2024 damage only.';
+  byId('scenario-note').textContent = number.format(summary.alt_changed_km2) + ' km² of mapped pine changes class under the alternate thresholds across the study area. The overlap describes the 2024 damage only.';
 }
 
 let priorityMarker;
 function renderPriorities() {
-  byId('priority-note').textContent = number.format(summary.priority_km2) + ' km² of pine stayed in the higher class under both distance rules. ' +
-    'The table ranks connected patches within county boundaries by area. The 2024 observations were kept out of this ranking.';
+  byId('priority-note').textContent = number.format(summary.priority_km2) + ' km² of pine stayed in the higher class under both rules. The table ranks connected patches within county boundaries by area. The 2024 observations were kept out of this ranking.';
   byId('priority-table').replaceChildren(...summary.priority_patches.slice(0, 5).map(patch => {
     const tr = document.createElement('tr');
     const position = [patch.lat, patch.lng];

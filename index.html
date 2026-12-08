@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mountain Pine Beetle Susceptibility | Colorado Front Range</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="styles.css?v=field-priorities">
+<link rel="stylesheet" href="styles.css?v=wording-update">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script defer src="map.js?v=field-priorities"></script>
+<script defer src="map.js?v=wording-update"></script>
 </head>
 <body>
 <header><div><p>Colorado Front Range</p><h1>Mountain Pine Beetle Susceptibility</h1></div><nav><a href="#priorities">Field priorities</a><a href="#summary">County results</a><a href="#methods">Data and methods</a></nav></header>
@@ -39,7 +39,7 @@
 <section id="priorities" class="sheet">
 <h2>Where to start checking</h2>
 <p id="priority-note"></p>
-<div class="table-wrap"><table><caption>Largest connected high-priority patches</caption>
+<div class="table-wrap"><table><caption>Large connected high-priority patches</caption>
 <thead><tr><th scope="col">Map location</th><th scope="col">County</th><th scope="col">Patch area (km²)</th></tr></thead>
 <tbody id="priority-table"></tbody></table></div>
 <p>Each point is inside its mapped patch. Check land ownership, access, and field conditions before visiting.</p>
@@ -47,8 +47,8 @@
 <section id="summary" class="sheet"><h2>County results</h2><p id="scenario-note"></p>
 <div class="table-wrap"><table><caption id="table-title"></caption><thead><tr><th scope="col">Map class</th><th scope="col">Area (km²)</th><th scope="col">2024 damage overlap (km²)</th></tr></thead><tbody></tbody></table></div></section>
 <section id="methods" class="sheet"><h2>Data and methods</h2>
-<p>This screening map combines mapped pine vegetation with distance from 2021–2023 mountain pine beetle damage. Greater proximity gives a higher screening class. The 2024 polygons are used for a separate comparison.</p>
-<p>Distances use projected buffers around the survey polygons, followed by an overlay with five LANDFIRE pine vegetation classes and the three counties. The alternate thresholds show how the class boundaries change. The surveys map observed damage and coverage can vary. The map supports prioritizing a closer look and does not estimate outbreak probability.</p>
+<p>This map combines pine vegetation with distance from 2021–2023 mountain pine beetle damage. Greater proximity gives a higher screening class. The 2024 polygons are used for a separate comparison.</p>
+<p>Distances use projected buffers around the polygons, followed by an overlay with five different LANDFIRE pine vegetation classes and the three counties. The surveys map observed damage, and coverage can vary. The map helps prioritize a closer look and does not estimate the probability of an outbreak.</p>
 <ul><li><a href="https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_InsectandDiseaseSurvey_01/MapServer/1">USDA Forest Service and partners · Insect and Disease Survey</a></li>
 <li><a href="https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2023/LF2023_EVT_CONUS/ImageServer">LANDFIRE · 2023 Existing Vegetation Type</a></li>
 <li><a href="https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Current/MapServer/82">U.S. Census Bureau · TIGERweb counties</a></li>
